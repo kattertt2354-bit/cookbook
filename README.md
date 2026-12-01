@@ -12,6 +12,10 @@
 
 - [Борщ](recipes/borsch.md)
 
+### Вторые блюда
+
+- [Плов](recipes/plov.md)
+
 ### Салаты
 
 - [Оливье](recipes/olivier.md)
